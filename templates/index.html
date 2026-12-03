@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hola Mundo | DevOps</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <main class="shell">
+    <header class="top"><span class="brand"><span class="mark">&gt;_</span> DEVOPS / LAB</span><span class="version">VERSIÓN 1.0.0</span></header>
+    <section class="hero">
+      <p class="eyebrow">ELECTIVA II &nbsp; / &nbsp; PRÁCTICA DE ENTREGA CONTINUA</p>
+      <h1>¡Hola, <span>Mundo!</span></h1>
+      <p class="lead">Una aplicación web sencilla, preparada para empaquetarse en un contenedor y distribuirse con Docker Hub.</p>
+      <div class="status"><span class="dot"></span> Servicio en ejecución</div>
+      <a class="health" href="{{ url_for('estado') }}">Consultar estado del servicio <span aria-hidden="true">↗</span></a>
+    </section>
+    <section class="stack" aria-label="Tecnologías del proyecto">
+      <article><small>01 / CÓDIGO</small><h2>Python + Flask</h2><p>Aplicación web</p></article>
+      <article><small>02 / EMPAQUETADO</small><h2>Docker</h2><p>Imagen y contenedor</p></article>
+      <article><small>03 / DISTRIBUCIÓN</small><h2>Docker Hub</h2><p>Registro de imágenes</p></article>
+    </section>
+    <footer>Proyecto académico · DevOps <span>HTTP / 8080</span></footer>
+  </main>
+</body>
+</html>
